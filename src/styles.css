@@ -1,0 +1,154 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f6f7fb;
+}
+
+.dark body {
+  background: #0f172a;
+}
+
+.blog-content {
+  color: inherit;
+  line-height: 1.75;
+}
+
+.blog-content h1,
+.blog-content h2,
+.blog-content h3 {
+  color: inherit;
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.blog-content h1 {
+  font-size: 2.25rem;
+}
+
+.blog-content h2 {
+  font-size: 1.75rem;
+}
+
+.blog-content h3 {
+  font-size: 1.35rem;
+}
+
+.blog-content p {
+  margin: 0.85rem 0;
+}
+
+.blog-content ul,
+.blog-content ol {
+  margin: 0.9rem 0;
+  padding-left: 1.5rem;
+}
+
+.blog-content ul {
+  list-style: disc;
+}
+
+.blog-content ol {
+  list-style: decimal;
+}
+
+.blog-content blockquote {
+  border-left: 4px solid #14b8a6;
+  color: #475569;
+  margin: 1.25rem 0;
+  padding: 0.25rem 0 0.25rem 1rem;
+}
+
+.dark .blog-content blockquote {
+  color: #cbd5e1;
+}
+
+.blog-content a {
+  color: #2563eb;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.blog-content img {
+  border-radius: 0.5rem;
+  display: block;
+  height: auto;
+  margin: 1.25rem 0;
+  max-width: 100%;
+}
+
+.ProseMirror {
+  min-height: 420px;
+  outline: none;
+  padding: 1.25rem;
+}
+
+.ProseMirror p.is-editor-empty:first-child::before {
+  color: #94a3b8;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+.ProseMirror h1,
+.ProseMirror h2,
+.ProseMirror h3 {
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 1rem 0 0.6rem;
+}
+
+.ProseMirror h1 {
+  font-size: 2rem;
+}
+
+.ProseMirror h2 {
+  font-size: 1.55rem;
+}
+
+.ProseMirror h3 {
+  font-size: 1.25rem;
+}
+
+.ProseMirror ul,
+.ProseMirror ol {
+  margin: 0.75rem 0;
+  padding-left: 1.25rem;
+}
+
+.ProseMirror ul {
+  list-style: disc;
+}
+
+.ProseMirror ol {
+  list-style: decimal;
+}
+
+.ProseMirror blockquote {
+  border-left: 4px solid #14b8a6;
+  color: #475569;
+  margin: 1rem 0;
+  padding-left: 1rem;
+}
+
+.dark .ProseMirror blockquote {
+  color: #cbd5e1;
+}
